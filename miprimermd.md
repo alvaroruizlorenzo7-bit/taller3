@@ -20,7 +20,6 @@ saludar("Alvaro")
 - Uvas
 
 [sitio oficial de Markdown](https://daringfireball.net/projects/markdown/)
-[prueba](enlace.md)
 [enlace a readme](README.md)
 
 ![Logo ](1758702555029.jpeg)
