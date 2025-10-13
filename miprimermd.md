@@ -22,7 +22,7 @@ saludar("Alvaro")
 [sitio oficial de Markdown](https://daringfireball.net/projects/markdown/)
 [enlace a readme](README.md)
 
-![Logo ](1758702555029.jpeg)
+![Logo ](foto.jpeg)
 
 | nombre       | apellido1                  | apelllido2  |
 |--------------|----------------------------|-------------|
