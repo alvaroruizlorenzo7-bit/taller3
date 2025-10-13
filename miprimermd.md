@@ -8,7 +8,7 @@ def saludar(nombre):
     print(f"Hola, {nombre}!")
 
 saludar("Alvaro")
-
+```
 1. A
 2. B
 3. C
@@ -21,8 +21,9 @@ saludar("Alvaro")
 
 [sitio oficial de Markdown](https://daringfireball.net/projects/markdown/)
 [prueba](enlace.md)
+[enlace a readme](README.md)
 
-![Logo ](/home/imagen/logo.png)
+![Logo ](1758702555029.jpeg)
 
 | nombre       | apellido1                  | apelllido2  |
 |--------------|----------------------------|-------------|
